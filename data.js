@@ -277,6 +277,12 @@
       "author": "semiwork",
       "steam": "https://store.steampowered.com/app/3241660/REPO/",
       "torrent": "https://rutracker.org/forum/dl.php?t=6658634"
+    },
+    {
+      "name": "PEAK",
+      "author": "Team PEAK",
+      "steam": "https://store.steampowered.com/app/3527290/PEAK/",
+      "torrent": ""
     }
   ]
 }
